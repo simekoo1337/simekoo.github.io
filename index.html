@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>Strona użytkownika simekoo</title>
+  <link rel="stylesheet" href="https://unpkg.com/98.css">
+  <style>
+    body {
+      background-color: #008080; /* klasyczny turkus Win98 */
+      font-family: "Microsoft Sans Serif", Tahoma, sans-serif;
+      padding: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+    }
+    .window {
+      max-width: 400px;
+      min-width: 250px;
+    }
+    .content {
+      padding: 10px;
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+    .profile-img {
+      width: 100px;
+      height: auto;
+      border: 2px solid black;
+      flex-shrink: 0;
+    }
+    .info-list {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+    .info-list li {
+      margin-bottom: 5px;
+    }
+    ul.nav {
+      list-style: none;
+      padding-left: 0;
+    }
+    ul.nav li {
+      margin-bottom: 8px;
+    }
+    a {
+      color: black;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="window">
+    <div class="title-bar">
+      <div class="title-bar-text">O mnie</div>
+      <div class="title-bar-controls">
+        <button aria-label="Close"></button>
+      </div>
+    </div>
+    <div class="window-body">
+      <div class="content">
+        <img src="profil.jpg" alt="Moje zdjęcie profilowe" class="profile-img">
+        <ul class="info-list">
+          <li><strong>Nick:</strong> simekoo</li>
+          <li><strong>Data urodzenia:</strong> 27.11.2006</li>
+          <li><strong>Ulubiony system:</strong> Arch Linux</li>
+          <li><strong>Hobby:</strong> Cały sprzęt komputerowy</li>
+          <li><strong>Ulubiona gra:</strong> Need for speed Most Wanted 2005</li>
+          <li><strong>Dlaczego styl Windows 98?</strong></li>
+          Ponieważ mimo mojego młodego wieku, to z nim mam najlepsze wspomnienia, gdy chodziłem do podstawówki to siedziały tam komputery właśnie z tym systemem, to na nich ogrywałem swoje pierwsze gierki i dzięki nim zafascynowałem się tym światem.
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="window">
+    <div class="title-bar">
+      <div class="title-bar-text">Nawigacja</div>
+      <div class="title-bar-controls">
+        <button aria-label="Close"></button>
+      </div>
+    </div>
+    <div class="window-body">
+      <div class="content">
+        <ul class="nav">
+          <li><a href="blog.html">📄 Blog</a></li>
+          <li><a href="sprzet.html">💻 Mój sprzęt</a></li>
+          <li><a href="linki.html">✉️ Linki</a></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
